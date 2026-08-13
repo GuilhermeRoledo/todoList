@@ -1,0 +1,25 @@
+.container {
+    padding: 80px;
+}
+
+.input-group {
+    padding: 40px 0px;
+    gap: 1rem;
+}
+
+.completed {
+    color: gray;
+    text-decoration: line-through;
+}
+
+#taskInput {
+    width: 300px;
+}
+
+#taskList li {
+    margin-bottom: 10px;
+}
+
+#taskList input[type="checkbox"] {
+    margin-right: 8px;
+}
